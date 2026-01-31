@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.CitraPlugin"
+        tools:targetApi="31">
+
+        <!--声明自己为xposed模块-->
+        <meta-data
+            android:name="xposedmodule"
+            android:value="true" />
+
+        <!--描述-->
+        <meta-data
+            android:name="xposeddescription"
+            android:value="扩展Citra功能" />
+
+        <!--xposed版本-->
+        <meta-data
+            android:name="xposedminversion"
+            android:value="53" />
+
+        <!--要注入的目标包-->
+        <meta-data
+            android:name="xposedscope"
+            android:value="org.citra.emu" />
+
+    </application>
+
+</manifest>
